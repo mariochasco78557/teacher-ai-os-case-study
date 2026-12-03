@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.venv/
+out/
+.env
+.env.*
+*.token.json
+token*.json
+credentials*.json
+client_secret*.json
